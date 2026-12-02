@@ -68,6 +68,8 @@ const destinations = [
     description: 'Capital gaúcha às margens do Guaíba, com parques, museus e o pôr do sol mais famoso do Sul.',
     latitude: -30.034647,
     longitude: -51.217658,
+    // Foto: Luciano Lanes/PMPA, Attribution, Wikimedia Commons (https://commons.wikimedia.org/wiki/File:IBPA_17398_-_Vista_a%C3%A9rea_da_Orla_Moacyr_Scliar,_na_capital._O_-_2018-10-02_-_Luciano_Lanes-PMPA_(cropped).jpg)
+    photoUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/IBPA_17398_-_Vista_a%C3%A9rea_da_Orla_Moacyr_Scliar%2C_na_capital._O_-_2018-10-02_-_Luciano_Lanes-PMPA_%28cropped%29.jpg/1280px-IBPA_17398_-_Vista_a%C3%A9rea_da_Orla_Moacyr_Scliar%2C_na_capital._O_-_2018-10-02_-_Luciano_Lanes-PMPA_%28cropped%29.jpg',
   },
   {
     key: 'gramado',
@@ -76,6 +78,8 @@ const destinations = [
     description: 'Cidade serrana conhecida pelo chocolate, pelo Natal Luz e pela arquitetura em estilo alpino.',
     latitude: -29.378,
     longitude: -50.876,
+    // Foto: Felipe Valduga from Porto Alegre, Brazil, CC BY 2.0, Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Panorama_of_Centro_de_Gramado_at_night_(24884860720).jpg)
+    photoUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Panorama_of_Centro_de_Gramado_at_night_%2824884860720%29.jpg/1280px-Panorama_of_Centro_de_Gramado_at_night_%2824884860720%29.jpg',
   },
   {
     key: 'rio',
@@ -84,6 +88,8 @@ const destinations = [
     description: 'Praias, morros e o Cristo Redentor.',
     latitude: -22.906847,
     longitude: -43.172897,
+    // Foto: Rafael Rabello de Barros, CC BY-SA 3.0, Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Cidade_Maravilhosa.jpg)
+    photoUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Cidade_Maravilhosa.jpg/1280px-Cidade_Maravilhosa.jpg',
   },
   {
     key: 'pendingDestination',
@@ -91,6 +97,8 @@ const destinations = [
     category: 'NATURE',
     description: 'Vale dos Vinhedos e passeio de Maria Fumaça. Sugestão aguardando o admin.',
     status: 'PENDING',
+    // Foto: MTur Destinos, Public domain, Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Renato_Soares_Passeios_e_experiencias_nas_Viniculas_Bento_Goncalves_RS_(40062059665).jpg)
+    photoUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Renato_Soares_Passeios_e_experiencias_nas_Viniculas_Bento_Goncalves_RS_%2840062059665%29.jpg/1280px-Renato_Soares_Passeios_e_experiencias_nas_Viniculas_Bento_Goncalves_RS_%2840062059665%29.jpg',
   },
 ];
 
@@ -103,6 +111,8 @@ const spots = [
     address: 'Av. Presidente João Goulart, 551',
     latitude: -30.034647,
     longitude: -51.241455,
+    // Foto: Lenny Maidana, CC BY-SA 4.0, Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Usina_do_Gas%C3%B4metro_in_2025_(zoom).jpg)
+    photoUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Usina_do_Gas%C3%B4metro_in_2025_%28zoom%29.jpg/1280px-Usina_do_Gas%C3%B4metro_in_2025_%28zoom%29.jpg',
   },
   {
     key: 'redencao',
@@ -112,6 +122,8 @@ const spots = [
     address: 'Av. Osvaldo Aranha',
     latitude: -30.036944,
     longitude: -51.215,
+    // Foto: Jefferson Bernardes/PMPA, Attribution, Wikimedia Commons (https://commons.wikimedia.org/wiki/File:IBPA_18762_-_Parque_Farroupilha_visto_do_alto._Parque_Farroupilha_-_2018-10-30_-_Jefferson_Bernardes-PMPA.jpg)
+    photoUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/IBPA_18762_-_Parque_Farroupilha_visto_do_alto._Parque_Farroupilha_-_2018-10-30_-_Jefferson_Bernardes-PMPA.jpg/1280px-IBPA_18762_-_Parque_Farroupilha_visto_do_alto._Parque_Farroupilha_-_2018-10-30_-_Jefferson_Bernardes-PMPA.jpg',
   },
   {
     key: 'mercado',
@@ -121,6 +133,8 @@ const spots = [
     address: 'Largo Glênio Peres',
     latitude: -30.027222,
     longitude: -51.228056,
+    // Foto: Tetraktys (Ricardo André Frantz), CC BY-SA 3.0, Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Mercado_p%C3%BAblico_de_porto_alegre.jpg)
+    photoUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Mercado_p%C3%BAblico_de_porto_alegre.jpg/1280px-Mercado_p%C3%BAblico_de_porto_alegre.jpg',
   },
   {
     key: 'ibere',
@@ -130,6 +144,8 @@ const spots = [
     address: 'Av. Padre Cacique, 2000',
     latitude: -30.075278,
     longitude: -51.246944,
+    // Foto: (WT-shared) Ricardo Rmx, CC BY-SA 3.0, Wikimedia Commons (https://commons.wikimedia.org/wiki/File:FundacaoIbereCamargo_(cropped).jpg)
+    photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/3/3b/FundacaoIbereCamargo_%28cropped%29.jpg',
   },
   {
     key: 'orla',
@@ -139,6 +155,8 @@ const spots = [
     address: 'Av. Edvaldo Pereira Paiva',
     latitude: -30.045,
     longitude: -51.235,
+    // Foto: Otávio Astor Vaz Costa, CC BY-SA 4.0, Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Orla-gua%C3%ADba-gasometro.jpg)
+    photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/e/ee/Orla-gua%C3%ADba-gasometro.jpg',
   },
   {
     key: 'pendingSpot',
@@ -147,6 +165,8 @@ const spots = [
     description: 'Armazéns históricos do porto. Sugestão aguardando o admin.',
     address: 'Av. Mauá',
     status: 'PENDING',
+    // Foto: Ricardo André Frantz (User:Tetraktys), CC BY-SA 3.0, Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Cais_Mau%C3%A1_5.jpg)
+    photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/b/ba/Cais_Mau%C3%A1_5.jpg',
   },
 ];
 
